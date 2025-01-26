@@ -14,9 +14,6 @@ function service () {
 function resume_HTML () {
     window.location.href = "qualifications_HTML.html";
 }
-function AI () {
-    window.location.href = "genai.html";
-}
 function portfolio_HTML () {
     window.location.href = "portfolio_HTML.html";
 }
