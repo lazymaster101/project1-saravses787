@@ -12,14 +12,14 @@ function service () {
 }
 
 function resume_HTML () {
-    window.location.href = "qualifications.html";
+    window.location.href = "qualifications_HTML.html";
 }
 function AI () {
-    window.location.href = "genai.html";
+    window.location.href = "genai_HTML.html";
 }
 function portfolio_HTML () {
-    window.location.href = "portfolio.html";
+    window.location.href = "portfolio_HTML.html";
 }
 function service_HTML () {
-    window.location.href = "service.html";
+    window.location.href = "service_HTML.html";
 }
