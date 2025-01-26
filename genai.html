@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 AI Webpage</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #1a1a2e;
+            color: #fff;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+        }
+
+        nav {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff4d4d;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .intro h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #1a1a2e;
+        }
+
+        .intro p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin: 1rem 0;
+        }
+
+        .textbox {
+            background-color: #fff;
+            border: 2px solid #1a1a2e;
+            border-radius: 8px;
+            padding: 1rem;
+            font-size: 1rem;
+            line-height: 1.5;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            white-space: pre-wrap;
+        }
+
+        .f1-info, .drivers-info {
+            margin-top: 2rem;
+        }
+
+        .f1-info h3, .drivers-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #1a1a2e;
+            margin-bottom: 1rem;
+        }
+
+        .f1-info p, .drivers-info ul {
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .drivers-info ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .drivers-info ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .game {
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .game canvas {
+            border: 2px solid #1a1a2e;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 1rem;
+            background-color: #1a1a2e;
+            color: #fff;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Seshadithya Saravanan</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="portfolio.html">Projects</a>
+            <a href="qualifications.html">Resume</a>
+            <a href="service.html">Service</a>
+            <a href="genai.html">AI Webpage</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <h2>Welcome to My F1-Themed AI Webpage</h2>
+            <p>Here, I explore the intersection of Formula 1 and cutting-edge AI concepts. Dive into my projects, services, and more through the navigation bar above.</p>
+        </div>
+
+        <div class="textbox">
+            <strong>Prompt:</strong>
+            <p>"Create a single webpage about F1 with fancy fonts and a navbar to home, projects, resume, service, and the current webpage (AI webpage). Include my name: Seshadithya Saravanan. Include the prompt in the website as a text box. Add a mini F1 game, information about drivers, and general information about F1."</p>
+        </div>
+
+        <div class="f1-info">
+            <h3>About Formula 1</h3>
+            <p>Formula 1 is the pinnacle of motorsport, featuring the fastest cars and the most skilled drivers in the world. With races held on iconic circuits worldwide, F1 combines cutting-edge technology, strategy, and sheer talent to create thrilling competition. Teams and drivers push the boundaries of performance to claim the prestigious championship titles.</p>
+        </div>
+
+        <div class="drivers-info">
+            <h3>Top Drivers</h3>
+            <ul>
+                <li>Lewis Hamilton - Mercedes</li>
+                <li>Max Verstappen - Red Bull Racing</li>
+                <li>Charles Leclerc - Ferrari</li>
+                <li>Fernando Alonso - Aston Martin</li>
+                <li>Lando Norris - McLaren</li>
+            </ul>
+        </div>
+
+        <div class="game">
+            <h3>Mini F1 Game</h3>
+            <p>Control your car and race against time! Use the arrow keys to move.</p>
+            <canvas id="f1Game" width="500" height="300"></canvas>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Seshadithya Saravanan. All rights reserved.
+    </footer>
+
+    <script>
+        const canvas = document.getElementById('f1Game');
+        const ctx = canvas.getContext('2d');
+
+        let carX = canvas.width / 2;
+        let carY = canvas.height - 30;
+        const carWidth = 20;
+        const carHeight = 40;
+        let speed = 2;
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'ArrowLeft' && carX > 0) {
+                carX -= speed;
+            } else if (event.key === 'ArrowRight' && carX < canvas.width - carWidth) {
+                carX += speed;
+            }
+        });
+
+        function drawCar() {
+            ctx.fillStyle = 'red';
+            ctx.fillRect(carX, carY, carWidth, carHeight);
+        }
+
+        function drawTrack() {
+            ctx.fillStyle = '#ccc';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+        }
+
+        function gameLoop() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            drawTrack();
+            drawCar();
+            requestAnimationFrame(gameLoop);
+        }
+
+        gameLoop();
+    </script>
+</body>
+</html>

@@ -1,0 +1,319 @@
+a:hover{
+    cursor: pointer;
+}
+
+a:link{
+    text-decoration: none;
+    color: black;
+}
+
+a:visited{
+    color: black;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+.flex-container{
+    display: flex;
+    justify-content: center;
+}
+
+.homepage{
+    margin:0%;
+    background-color:antiquewhite;
+}
+
+p{
+    font-family: monospace;
+}
+
+.home-navbar{
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-side{
+    width:auto;
+    display:flex;
+    /* vertical-align: middle; */
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.logo{
+    background-color: midnightblue;
+    width: 25px;
+    height:25px;
+    border-radius: 50%;
+}
+
+.logo-name{
+    font-family: monospace;
+    font-size: large;
+    font-weight: bolder;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+.right-side{
+    display: flex;
+    align-items: center;
+}
+
+.navbar-links{
+    font-family: monospace;
+    /* font-weight: bolder; */
+}
+
+.separators{
+    font-family: monospace;
+    width:min-content;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.profile-picture{
+    height: 750px;
+    clip-path: circle(34%);
+    align-content: center;
+}
+
+.welcome-div{
+    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.welcome-text{
+    font-family: monospace;
+    font-size:75px;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    width:min-content
+}
+
+.intro-paragraph{
+    width: 400px;
+    font-family: monospace;
+    font-size: medium;
+    margin-bottom: 50px;
+}
+
+.button-1{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color:rgb(180, 234, 248);
+    border-width: 2px;
+    font-family: monospace;
+    font-weight: bold;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    transition: 0.5s;
+}
+
+.button-1:hover{
+    background-color: white;
+    opacity: 1;
+}
+
+.button-2{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: rgb(255, 227, 71);
+    border-width: 2px;
+    font-family: monospace;
+    font-weight: bold;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    transition: 0.5s;
+
+}
+
+.button-2:hover{
+    background-color: white;
+    opacity: 1;
+}
+
+.button-3{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: rgb(240, 210, 209);
+    border-width: 2px;
+    font-family: monospace;
+    font-weight: bold;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    transition: 0.5s;
+
+}
+
+.button-3:hover{
+    background-color: white;
+    opacity: 1;
+}
+
+.button-4{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: rgb(243, 83, 43);
+    border-width: 2px;
+    font-family: monospace;
+    font-weight: bold;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    transition: 0.5s;
+
+}
+
+.button-4:hover{
+    background-color: white;
+    opacity: 1;
+}
+
+.button-5{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color:rgb(147, 200, 153);
+    border-width: 2px;
+    font-family: monospace;
+    font-weight: bold;
+    margin-bottom: 10px;
+    transition: 0.5s;
+
+}
+
+.button-5:hover{
+    background-color: white;
+    opacity: 1;
+}
+
+.footer{
+    justify-content: space-evenly;
+    align-items: center;
+    display: flex;
+}
+
+.footer-divs{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.footer-header{
+    font-family: monospace;
+    font-weight: bold;
+}
+
+.footer-links{
+    font-family: monospace;
+}
+
+.qualifications{
+    margin:0%;
+    background-color:antiquewhite;
+}
+
+.main-div{
+    display:flex;
+    flex-direction: column;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding-left: 200px;
+    padding-right: 200px;   
+    justify-content: space-between;
+    height: 100%;
+}
+
+.main-div > div{
+    display:flex;
+    justify-content: space-between;
+}
+
+.resume-iframe{
+    height: 900px;
+    width: 830px;
+    border: none;
+}
+
+.skills-div{
+    display:flex;
+    justify-content: space-between;
+}
+
+h1{
+    font-family: monospace;
+}
+
+hr{
+    color: black;
+    height: 100%;
+    width: 100%;
+    border-style:double;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+ul{
+    width: 500px;
+}
+
+li{
+    font-family: monospace;
+    font-size: large;
+}
+
+.areas-of-interest{
+    display:flex;
+    justify-content: space-between;
+}
+
+.heading-description{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: 600px;
+}
+
+.service-page{
+    margin:0%;
+    background-color:antiquewhite;
+}
+
+.PT-description > p{
+    width: 750px;
+}
+
+.TA-description > p{
+    width: 750px;
+}
+
+.portfolio-page{
+    margin:0%;
+    background-color:antiquewhite;
+}
+
+h2{
+    font-family: monospace;
+}
+
+.project-div{
+    display:flex;
+}
+
+
+.uno-img{
+    width: 300px;
+}
+
+.project-div > img{
+    border-radius: 4px;
+}
