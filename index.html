@@ -2,7 +2,7 @@
 <html>
     <head>
         <title>Seshadithya Saravanan</title>
-        <link rel="stylesheet" href="style.css">
+        <link id = "mainStyleSheet" rel="stylesheet" href="style.css">
     </head>
     <body class="homepage">
         <div class="main-div">
@@ -36,6 +36,69 @@
                     <a href="genai.html" class="navbar-links">
                         AI
                     </a>
+                    <a class = "separators">
+                        |
+                    </a>
+                    <a onclick = "toggleStyleSheet()" class = "navbar-links">
+                        Change Style
+                    </a>
+                </div>
+            </div>
+            <div class="main-content">
+                <div class="profile-pic-card">
+                    <div class="top-intro">
+                        <img src="IMG_8498 2.png" class = "profile-picture">
+                        <pre class = "card-name">
+Seshadithya 
+        Saravanan</pre>
+                        <hr class = "card-line">
+                        <p>
+                            web developer
+                        </p>
+                    </div>
+                    <div class="bottom-intro">
+                        <a href="https://www.linkedin.com/in/seshadithya-s-50590b24b">
+                            <img height = "30px" src = "square-linkedin-logo-isolated-white-background_469489-892.jpg.avif">
+                        </a>
+                        <a href="https://github.com/superlazymaster/Projects">
+                            <img height = "30px" src = "git-logo.png">
+                        </a>
+                        <a href="mailto:saravses787@tamu.edu">
+                            <img height = "30px" src = "google-gmail-logo-symbol-design-illustration-free-vector.jpg">
+
+                        </a>
+
+                    </div>
+                </div>
+                <div class="intro-text-card">
+                    <h1>
+                        Howdy!  
+                    </h1>
+                    <h3>
+                        Sophomore CS Student at <a style = "color: rgb(0, 80, 255);" href="https://www.tamu.edu/index.html">Texas A&M University</a>
+                    </h3>
+                    <div class="button-div">
+                        <button onclick = "resume()">
+                            RESUME
+                        </button>
+                        <button onclick = "portfolio()">
+                            PROJECTS
+                        </button>
+                        <button  onclick = "service()">
+                            SERVICE
+                        </button>
+                        <button onclick = "AI()">
+                            AI
+                        </button>
+                        <button onclick = "toggleStyleSheet()">
+                            CHANGE STYLE                        
+                        </button>
+                    </div>
+                    <p>
+                        My name is Seshadithya Saravanan and I am a sophomore computer science student in Texas A&M's class of 2027. 
+                        I was born in Gurgaon, Haryana in India, brought up in <a style = "color:rgb(0, 80, 255);" href="https://chennai.nic.in/">Chennai</a> and Bengaluru. My hometown is <a style = "color:rgb(0, 80, 255);" href="https://ariyalur.nic.in/">Ariyalur</a> and Trichy.
+                        I am from Austin, TX.
+                    </p>
                 </div>
             </div>
             <div class="flex-container">
@@ -47,8 +110,8 @@
                         Howdy!
                     </p>
                     <p class = "intro-paragraph">
-                        My name is Seshadithya Saravanan and I am a sophomore computer science student in Texas A&M's class of 2027. 
-                        I born in Gurgaon, Haryana in India, brought up in Chennai and Bengaluru. My hometown is Ariyalur and Trichy.
+                        My name is Seshadithya Saravanan and I am a sophomore computer science student in <a style = "color:rgb(0, 80, 255);" href="https://www.tamu.edu/index.html">Texas A&M</a>'s class of 2027. 
+                        I was born in Gurgaon, Haryana in India, brought up in <a style = "color:rgb(0, 80, 255)" href="https://chennai.nic.in/">Chennai</a> and Bengaluru. My hometown is <a style = "color:rgb(0, 80, 255);" href="https://ariyalur.nic.in/">Ariyalur</a> and Trichy.
                         I am from Austin, TX.
                     </p>
                     <div class="button-div">
@@ -64,7 +127,7 @@
                         <button onclick = "AI()" class = "button-4">
                             AI
                         </button>
-                        <button class="button-5">
+                        <button onclick = "toggleStyleSheet()" class="button-5">
                             Change Style
                         </button>
                     </div>
@@ -105,7 +168,6 @@
                 </div>
             </div>
         </div>
-
         <script src="script.js"></script>
     </body>
 </html>

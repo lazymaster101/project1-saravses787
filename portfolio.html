@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <link rel="stylesheet" href="style.css">
+        <link id = "mainStyleSheet" rel="stylesheet" href="style.css">
         <title>Portfolio</title>
     </head>
 
@@ -37,10 +37,88 @@
                     <a href="genai.html" class="navbar-links">
                         AI
                     </a>
+                    <a class = "separators">
+                        |
+                    </a>
+                    <a onclick = "toggleStyleSheet()" class = "navbar-links">
+                        Change Style
+                    </a>
                 </div>
             </div>
 
-            <div style = "display: flex;
+
+            <div class="container-div-2">
+                <div class="resume-logo">
+                    <div class = "logo"> 
+                    </div>
+                    <h1>
+                        Projects
+                    </h1>
+                </div>
+                <div class="project-container">
+                    <div class="project-description">
+                        <div class="project-heading">
+                            <div class="vertical-line">
+                            </div>
+                            <h2>
+                                Super8s
+                            </h2>
+                        </div>
+                        
+                        <div class="project-info">
+                                <p>
+                                    Super8s is a simple and fun card game I developed during my CSCE 120 class. The game challenges players to match cards by suit or number, with special cards like "Wild 8s" that add strategic elements. To enhance gameplay, I implemented a basic bot player that either picks the first playable card in its hand or draws from the deck if no move is available. This project was a great learning experience in programming game logic and creating interactive applications.
+                                </p>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img class="project-img" src="Adobe Express - file (1).jpg">
+                    </div>
+                </div>
+
+                <div class="project-container">
+                    <div class="project-description">
+                        <div class="project-heading">
+                            <div class="vertical-line">
+                            </div>
+                            <h2>
+                                Dungeon Crawler
+                            </h2>
+                        </div>
+                        
+                        <div class="project-info">
+                                <p>
+                                    I created a console-based Dungeon Crawler in C++ as part of my coursework. The game challenges players to navigate a grid-based dungeon, avoiding traps, battling monsters, and collecting treasure. The inventory system is streamlined to track treasure collected during the adventure. This project helped me refine my understanding of object-oriented programming, grid-based game logic, and managing player interactions in a text-based environment.                                </p>
+                        </div>
+                    </div>
+                    <div>
+                        <img class="project-img" src="Dungeon Crawler.jpg">
+                    </div>
+                </div>
+
+                <div class="project-container">
+                    <div class="project-description">
+                        <div class="project-heading">
+                            <div class="vertical-line">
+                            </div>
+                            <h2>
+                                Computer Organization
+                            </h2>
+                        </div>
+                        
+                        <div class="project-info">
+                                <p>
+                                    I designed and implemented essential components of computer organization, including logic gates, multi-way multiplexers, a Ripple Carry Adder-based ALU with a program counter, and a scalable memory system ranging from D Flip-Flops to 512 KB RAM. As part of the project, I developed a fully functional CPU integrated with ROM, RAM, SCREEN, and KEYBOARD components, utilizing the Bitbot instruction set alongside an assembler and disassembler written in C++. Additionally, I created functional Hack Assembly programs such as a palindrome checker, calculator, and GCD calculator, solidifying my understanding of low-level programming and system design.                    </p>
+                                </div>
+                    </div>
+                    <div>
+                        <img class="project-img" src="CompOrg.jpg">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class = "style-1-heading" style = "display: flex;
                         flex-direction: column;
                         justify-content: space-around;
                         ">
@@ -124,5 +202,6 @@
                 </div>
             </div>
         </div>
+        <script src="script.js"></script>
     </body>
 </html>

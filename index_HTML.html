@@ -2,6 +2,7 @@
 <html>
     <head>
         <title>Seshadithya Saravanan</title>
+        <!-- <link id = "mainStyleSheet" rel="stylesheet" href="style.css"> -->
     </head>
     <body class="homepage">
         <div class="main-div">
@@ -14,27 +15,90 @@
                     </a>
                 </div>
                 <div class="right-side">
-                    <a href="portfolio_HTML.html" class="navbar-links">
+                    <a href="portfolio.html" class="navbar-links">
                         Projects                
                     </a>
                     <p class = "separators">
                         |
                     </p>
-                    <a href = "qualifications_HTML.html" class="navbar-links">
+                    <a href = "qualifications.html" class="navbar-links">
                         Resume 
                     </a>
                     <a class = "separators">
                         |
                     </a>
-                    <a href="service_HTML.html" class="navbar-links">
+                    <a href="service.html" class="navbar-links">
                         Service 
                     </a>
                     <a class = "separators">
                         |
                     </a>
-                    <a class="navbar-links">
+                    <a href="genai.html" class="navbar-links">
                         AI
                     </a>
+                    <a class = "separators">
+                        |
+                    </a>
+                    <a class = "navbar-links">
+                        Change Style
+                    </a>
+                </div>
+            </div>
+            <div class="main-content">
+                <div class="profile-pic-card">
+                    <div class="top-intro">
+                        <img src="IMG_8498 2.png" class = "profile-picture">
+                        <pre class = "card-name">
+Seshadithya 
+        Saravanan</pre>
+                        <hr class = "card-line">
+                        <p>
+                            web developer
+                        </p>
+                    </div>
+                    <div class="bottom-intro">
+                        <a href="https://www.linkedin.com/in/seshadithya-s-50590b24b">
+                            <img height = "30px" src = "square-linkedin-logo-isolated-white-background_469489-892.jpg.avif">
+                        </a>
+                        <a href="https://github.com/superlazymaster/Projects">
+                            <img height = "30px" src = "git-logo.png">
+                        </a>
+                        <a href="mailto:saravses787@tamu.edu">
+                            <img height = "30px" src = "google-gmail-logo-symbol-design-illustration-free-vector.jpg">
+
+                        </a>
+
+                    </div>
+                </div>
+                <div class="intro-text-card">
+                    <h1>
+                        Howdy!  
+                    </h1>
+                    <h3>
+                        Sophomore CS Student at <a href="https://www.tamu.edu/index.html">Texas A&M University</a>
+                    </h3>
+                    <div class="button-div">
+                        <button onclick = "resume()">
+                            RESUME
+                        </button>
+                        <button onclick = "portfolio()">
+                            PROJECTS
+                        </button>
+                        <button  onclick = "service()">
+                            SERVICE
+                        </button>
+                        <button onclick = "AI()">
+                            AI
+                        </button>
+                        <button>
+                            CHANGE STYLE                        
+                        </button>
+                    </div>
+                    <p>
+                        My name is Seshadithya Saravanan and I am a sophomore computer science student in Texas A&M's class of 2027. 
+                        I was born in Gurgaon, Haryana in India, brought up in <a href="https://chennai.nic.in/">Chennai</a> and Bengaluru. My hometown is <a href="https://ariyalur.nic.in/">Ariyalur</a> and Trichy.
+                        I am from Austin, TX.
+                    </p>
                 </div>
             </div>
             <div class="flex-container">
@@ -46,21 +110,21 @@
                         Howdy!
                     </p>
                     <p class = "intro-paragraph">
-                        My name is Seshadithya Saravanan and I am a sophomore computer science student in Texas A&M's class of 2027. 
-                        I born in Gurgaon, Haryana in India, brought up in Chennai and Bengaluru. My hometown is Ariyalur and Trichy.
+                        My name is Seshadithya Saravanan and I am a sophomore computer science student in <a href="https://www.tamu.edu/index.html">Texas A&M</a>'s class of 2027. 
+                        I was born in Gurgaon, Haryana in India, brought up in <a href="https://chennai.nic.in/">Chennai</a> and Bengaluru. My hometown is <a href="https://ariyalur.nic.in/">Ariyalur</a> and Trichy.
                         I am from Austin, TX.
                     </p>
                     <div class="button-div">
-                        <button onclick = "resume_HTML()" class = "button-1">
+                        <button onclick = "resume()" class = "button-1">
                             Resume
                         </button>
-                        <button onclick = "service_HTML()" class = "button-2">
+                        <button onclick = "service()" class = "button-2">
                             Service
                         </button>
-                        <button onclick = "portfolio_HTML()" class = "button-3">
+                        <button onclick = "portfolio()" class = "button-3">
                             Projects
                         </button>
-                        <button class = "button-4">
+                        <button onclick = "AI()" class = "button-4">
                             AI
                         </button>
                         <button class="button-5">
@@ -104,7 +168,6 @@
                 </div>
             </div>
         </div>
-
         <script src="script.js"></script>
     </body>
 </html>

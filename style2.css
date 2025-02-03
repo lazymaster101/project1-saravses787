@@ -1,0 +1,480 @@
+.resume-div {
+    display: none;
+}
+
+.skills-div{
+    display: none;
+}
+
+.areas-of-interest{
+    display: none;
+}
+
+.flex-container{
+    display: none;
+}
+
+.homepage{
+    margin: 0px;
+}
+
+a:hover{
+    cursor: pointer;
+}
+
+a:link{
+    text-decoration: none;
+    color: black;
+}
+
+a:visited{
+    color: black;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.main-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.home-navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:auto;
+    padding: 50px;
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    background-color: white;
+    z-index: 300;
+}
+
+.left-side{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.logo{
+    width: 20px;
+    height: 20px;
+    background-color: rgb(0, 80, 255);
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-name{
+    font-family:   Geneva,Tahoma, sans-serif;
+    font-size: x-large;
+    font-weight: bold;
+    vertical-align: middle;
+    letter-spacing: 2px;
+
+}
+
+.right-side{
+    display: flex;
+    align-items: center;
+}
+
+.navbar-links{
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 25;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.75s;
+}
+
+.navbar-links:hover{
+    color:rgb(0, 80, 255);
+}
+
+.separators{
+    margin-left: 5px;
+    margin-right: 5px;
+    width:min-content;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-family: Geneva, Tahoma, sans-serif;
+}
+
+.main-content{
+    /* border: 2px solid black; */
+    padding: 25px;
+    background: url(Screenshot\ 2025-01-31\ at\ 1.24.07\ PM.png);
+    background-repeat:  repeat-y;
+    background-size: 45vw auto;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    /* position: relative; */
+}
+
+.profile-pic-card{
+    /* position: absolute; */
+    /* margin-left: 30vw; */
+    margin-left: 250px;
+    margin-right: 25px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    /* border: 5px;
+    border-style: dashed; */
+    box-shadow: -5px 5px 10px gray;
+
+}
+
+
+.profile-picture{
+    height: 250px;
+    clip-path: circle();
+    align-content: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.top-intro{
+    padding-left: 75px;
+    padding-right: 75px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    background: rgb(245, 236, 230);
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottom-intro{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    background: white;
+}
+
+.intro-text-card{
+    display: flex;
+    flex-direction: column;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding-bottom: 100px;
+}
+
+.card-name{
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 900;
+    font-size: x-large;
+    letter-spacing: 2px;
+}
+
+.card-line{
+    color: rgb(0, 80, 255);
+    /* height: 1px; */
+    width: 100px;
+    border-style: double;
+}
+
+.top-intro > p{
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 50;
+    font-size: small;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+.button-div{
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.footer{
+    visibility: hidden;
+    display: none;
+}
+
+.intro-text-card > h1 {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 900;
+    font-size: 75px;
+    margin: 0px;
+}
+
+.intro-text-card > h3 {
+    font-family: Geneva, Tahoma, sans-serif;
+    margin-bottom: 50px;
+}
+
+
+.button-div > button{
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-right: 25px;
+    padding-left: 25px;
+    margin-right: 10px;
+    border-radius: 20px;
+    font-family: Geneva, Tahoma, sans-serif;
+    border-width: 0.5px;
+    background-color: white;
+    font-weight: bold;
+    transition: 0.5s;
+    letter-spacing: 2px;
+}
+
+.button-div > button:hover{
+    background-color:  rgb(0, 80, 255);
+    color: white;
+    border-color: white;
+}
+
+.intro-text-card > p{
+    width: 500px;
+    font-family: Geneva, Tahoma, sans-serif;
+    line-height: 25px;
+    font-weight: 100;
+    color: gray;
+    letter-spacing: 1px;
+}
+
+.qualifications {
+    margin: 0px;
+}
+
+.container-div-2{
+    background: url(Screenshot\ 2025-01-31\ at\ 1.24.07\ PM.png);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    /* align-items: center; */
+    /* padding-top: 100px;
+    padding-bottom: 50px; */
+    /* width: 100vw; */
+    width:auto;
+    padding-left: 500px;
+    padding-right: 500px;
+}
+
+.resume-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.resume-logo > h1 {
+    font-family: Geneva, Tahoma, sans-serif;
+}
+
+.topic-headers {
+    font-family: Geneva, Tahoma, sans-serif;
+    margin-top: 25px;
+    margin-bottom: 50px;
+}
+
+.experience-container{
+    background-color: white;
+    /* width: 100%; */
+    /* height: 250px; */
+    box-shadow: 0px 0px 10px gray;
+    display: flex;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    justify-content: space-between;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+
+.experience-container-heading{
+    font-family: Geneva, Tahoma, sans-serif;
+    color: rgb(0, 80, 255);
+}
+
+.experience-container-description{
+    display: flex;
+    justify-content: space-between;
+}
+
+.desc1 {
+    font-family: Geneva, Tahoma, sans-serif;
+    width: 200px;
+}
+
+.desc2{
+    width: 300px;
+    font-family: Geneva, Tahoma, sans-serif;
+
+}
+
+.experience-container > p {
+    /* width: 300px; */
+    font-family: Geneva, Tahoma, sans-serif;
+}
+
+.left-side-content > h3 {
+    font-family: Geneva, Tahoma, sans-serif;
+    color:  rgb(0, 80, 255);
+}
+
+.left-side-content > h4 {
+    font-family: Geneva, Tahoma, sans-serif;
+}
+
+.bulleted-container{
+    background-color: white;
+    /* height: 250px; */
+    box-shadow: 0px 0px 10px gray;
+    display: flex;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    justify-content: space-between;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+
+.row{
+    display: flex;
+    justify-content: space-around;
+    font-family: Geneva, Tahoma, sans-serif;
+}
+
+.row-mini{
+    display: flex;
+    align-items:flex-start;
+    font-family: Geneva, Tahoma, sans-serif;
+
+}
+
+.row-elements{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mini-logo{
+    width: 10px;
+    height: 10px;
+    background-color: rgb(0, 80, 255);
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.desc1-bullet{
+    display: flex;
+    flex-direction: column;
+
+}
+
+hr {
+    display:none;
+}
+
+.portfolio-page{
+    margin: 0px;
+}
+
+.project-container{
+    background-color: white;
+    width: 100%;
+    /* height: 250px; */
+    box-shadow: 0px 0px 10px gray;
+    display: flex;
+    flex-direction: row;
+    
+    margin-bottom: 25px;
+    justify-content: space-between;
+}
+
+.vertical-line{
+    height: 50px;
+    width: 10px;
+    background-color: rgb(0, 80, 255);
+    /* padding: 10px; */
+    margin-right: 25px;
+}
+
+.project-info {
+    margin-left: 25px;
+    font-family: Geneva, Tahoma, sans-serif;
+}
+
+.project-heading{
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: row;
+    font-family: Geneva, Tahoma, sans-serif;
+    color: rgb(0, 80, 255);
+}
+
+.project-description{
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+}
+
+.project-info{
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px;
+}
+
+.project-img{
+    margin: 0px;
+    padding: 0px;
+    display: block;
+}
+
+.style-1-heading{
+    display: none;
+    visibility: hidden;
+    position: absolute;
+}
+
+.project-div{
+    display: none;
+    visibility: hidden;
+    position: absolute;
+}
+
+.PT-description{
+    display: none;
+    visibility: hidden;
+    position: absolute;
+}
+
+.service-page{
+    margin: 0px;
+}
+
+.TA-description{
+    display: none;
+    visibility: hidden;
+    position: absolute;
+}
+
+.main-content-row{
+    display: flex;
+}
