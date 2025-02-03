@@ -108,7 +108,8 @@ button:hover {
 .main-content{
     /* border: 2px solid black; */
     padding: 25px;
-    background: url(Screenshot\ 2025-01-31\ at\ 1.24.07\ PM.png);
+    background: url("background.png");
+    /* background: beige; */
     background-repeat:  repeat-y;
     background-size: 45vw auto;
     display: flex;
@@ -254,7 +255,7 @@ button:hover {
 }
 
 .container-div-2{
-    background: url(Screenshot\ 2025-01-31\ at\ 1.24.07\ PM.png);
+    background: url("background.png");
     display: flex;
     justify-content: center;
     flex-direction: column;
